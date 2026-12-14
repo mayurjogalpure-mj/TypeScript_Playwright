@@ -1,0 +1,20 @@
+{
+    "default": {
+        "paths": [
+            "src/test/features/**/*.feature"
+        ],
+        "requireModule": [
+            "tsx/cjs"
+        ],
+        "require": [
+            "hooks/**/*.ts",
+            "src/test/steps/**/*.ts"
+        ],
+        "format": [
+            "progress",
+            "progress-bar",
+            "html:reports/cucumber-report.html"
+        ],
+        "dryRun": false
+    }
+}
